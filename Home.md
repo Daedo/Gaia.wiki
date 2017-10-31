@@ -16,6 +16,10 @@ All units are if not noted otherwise relative to our solar system:
 * Astronomic Units (AU) = Distance between the earth and the sun.
 * Lunar Distances (LD) = Distances between the moon and the earth.
 
+Just enter the data of your world and let the system calculate the rest.  
+Once you have build your stars and planets you can put them into orbit and then add moons.  
+Remember to save your progress before closing the page.
+
 # Sources
 Project Gaia uses the data and formulas provided by [Artifexian](http://www.youtube.com/artifexian) and [Seager et al.](https://arxiv.org/abs/0707.2895)
 
