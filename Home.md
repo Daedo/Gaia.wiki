@@ -6,7 +6,7 @@ With just a few inputs it creates many of the physical characteristics of stars,
 Project Gaia also visualizes some of the characterics like the size and color of stars, the composition of planets or their orbits.  
 The Tool will also give you some feedback about the realism of your system (which you are of course free to ignore and handwave away ;) ).
 
-Project Gaia runs fully [online](daedo.github.io/Gaia).
+Project Gaia runs fully [online](http://daedo.github.io/Gaia).
 
 # How to use the tool 
 All units are if not noted otherwise relative to our solar system:
